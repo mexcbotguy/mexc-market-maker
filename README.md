@@ -41,7 +41,7 @@ A market maker provides liquidity by always having both buy and sell orders on t
 ## Installation
 
 ```bash
-git clone https://github.com/your-user/mexc-market-maker.git
+git clone https://github.com/mexcbotguy/mexc-market-maker.git
 cd mexc-market-maker
 npm install
 ```
